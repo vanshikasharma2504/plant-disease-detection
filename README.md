@@ -54,12 +54,12 @@ Best model (MobileNetV2), per-class metrics on the test set:
 
 Example prediction on a random leaf: true label *Blueberry – healthy*, predicted *Blueberry – healthy* with 99.32% confidence.
 
-📓 **Full notebook with all outputs (graphs, confusion matrix, classification report):** [`plant-disease-detection-cnn-and-mobilenetv2.ipynb`](plant-disease-detection-cnn-and-mobilenetv2.ipynb) · also on [Kaggle](https://www.kaggle.com/code/vanshikashr/plant-disease-detection-cnn-and-mobilenetv2)
+📓 **Full notebook with all outputs (graphs, confusion matrix, classification report):** [view the executed notebook on Kaggle](https://www.kaggle.com/code/vanshikashr/plant-disease-detection-cnn-and-mobilenetv2) (trained on a Kaggle T4 GPU, about 38 minutes). The code is in [`plant_disease_detection.ipynb`](plant_disease_detection.ipynb).
 
 ## How to run
 
 ### On Kaggle (recommended, free GPU)
-1. Create a new Kaggle notebook and go to **File → Import Notebook**, then import `plant-disease-detection-cnn-and-mobilenetv2.ipynb`.
+1. Create a new Kaggle notebook and go to **File → Import Notebook**, then import `plant_disease_detection.ipynb`.
 2. Click **Add Input** and add the **PlantVillage Dataset** (by abdallahalidev).
 3. Under **Settings → Accelerator**, choose a GPU.
 4. Click **Run All**.
@@ -68,7 +68,7 @@ Example prediction on a random leaf: true label *Blueberry – healthy*, predict
 ```bash
 pip install -r requirements.txt
 # Download the dataset from Kaggle and set DATA_DIR in the notebook to the "color" folder
-jupyter notebook plant-disease-detection-cnn-and-mobilenetv2.ipynb
+jupyter notebook plant_disease_detection.ipynb
 ```
 
 ### Predict on your own image
@@ -79,7 +79,7 @@ python predict.py path/to/leaf.jpg
 
 ## Project structure
 ```
-├── plant-disease-detection-cnn-and-mobilenetv2.ipynb   # full pipeline with all outputs: EDA, preprocessing, CNN, transfer learning, evaluation
+├── plant_disease_detection.ipynb   # full pipeline: EDA, preprocessing, CNN, transfer learning, evaluation
 ├── predict.py                      # command-line prediction using the saved model
 ├── requirements.txt
 └── README.md
