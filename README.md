@@ -42,19 +42,19 @@ Evaluated on a held-out test set of 5,440 images the models never saw during tra
 
 | Model | Test accuracy | Test loss |
 |---|---|---|
-| Custom CNN | **93.05%** | 0.251 |
-| MobileNetV2 (transfer learning) | **93.58%** | 0.214 |
+| Custom CNN | **93.53%** | 0.272 |
+| MobileNetV2 (transfer learning) | **93.55%** | 0.217 |
 
 Best model (MobileNetV2), per-class metrics on the test set:
 
 | Metric | Precision | Recall | F1-score |
 |---|---|---|---|
-| Weighted average | 0.938 | 0.936 | 0.935 |
-| Macro average | 0.929 | 0.914 | 0.919 |
+| Weighted average | 0.938 | 0.935 | 0.935 |
+| Macro average | 0.928 | 0.914 | 0.918 |
 
-Example prediction on a random leaf: true label *Blueberry – healthy*, predicted *Blueberry – healthy* with 99.32% confidence.
+Example prediction on a random leaf: true label *Blueberry – healthy*, predicted *Blueberry – healthy* with 98.79% confidence.
 
-📓 **Full notebook with all outputs (graphs, confusion matrix, classification report):** [view the executed notebook on Kaggle](https://www.kaggle.com/code/vanshikashr/plant-disease-detection-cnn-and-mobilenetv2) (trained on a Kaggle T4 GPU, about 38 minutes). The code is in [`plant_disease_detection.ipynb`](plant_disease_detection.ipynb).
+📓 **Full notebook with all outputs (graphs, confusion matrix, classification report):** [view the executed notebook on Kaggle](https://www.kaggle.com/code/vanshikashr/plant-disease-detection-cnn-and-mobilenetv2) (trained on a Kaggle T4 GPU, about 42 minutes). The code is in [`plant_disease_detection.ipynb`](plant_disease_detection.ipynb).
 
 ## How to run
 
