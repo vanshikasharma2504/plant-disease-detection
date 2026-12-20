@@ -78,4 +78,4 @@ python predict.py path/to/leaf.jpg
 - Testing on real field images, which have more background noise than PlantVillage
 
 ## Author
-**Anushika Malviya** — Integrated M.Tech CSE (Computational & Data Science), VIT Bhopal
+**Vanshika Sharma** — [GitHub](https://github.com/vanshikasharma2504)
