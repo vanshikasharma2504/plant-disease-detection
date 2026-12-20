@@ -38,10 +38,23 @@ Two approaches are trained and compared:
 
 ## Results
 
-| Model | Test accuracy |
-|---|---|
-| Custom CNN | _add after running_ |
-| MobileNetV2 (transfer learning) | _add after running_ |
+Evaluated on a held-out test set of 5,440 images the models never saw during training:
+
+| Model | Test accuracy | Test loss |
+|---|---|---|
+| Custom CNN | **93.05%** | 0.251 |
+| MobileNetV2 (transfer learning) | **93.58%** | 0.214 |
+
+Best model (MobileNetV2), per-class metrics on the test set:
+
+| Metric | Precision | Recall | F1-score |
+|---|---|---|---|
+| Weighted average | 0.938 | 0.936 | 0.935 |
+| Macro average | 0.929 | 0.914 | 0.919 |
+
+Example prediction on a random leaf: true label *Blueberry – healthy*, predicted *Blueberry – healthy* with 99.32% confidence.
+
+📓 **Full notebook with all outputs (graphs, confusion matrix, classification report):** [Kaggle notebook](https://www.kaggle.com/code/vanshikashr/plant-disease-detection-cnn-and-mobilenetv2)
 
 ## How to run
 
@@ -75,7 +88,7 @@ python predict.py path/to/leaf.jpg
 ## Future work
 - Grad-CAM heatmaps to show which part of the leaf drove the prediction
 - A Streamlit web app for uploading leaf photos
-- Testing on real field images, which have more background noise than PlantVillage
+- Testing on real field images with more varied backgrounds
 
 ## Author
 **Vanshika Sharma** — [GitHub](https://github.com/vanshikasharma2504)
